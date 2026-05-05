@@ -1,0 +1,13 @@
+name: Pi Runner Test
+on: [push]
+
+jobs:
+  pi-job:
+    runs-on: self-hosted
+    steps:
+      - name: Check Architecture
+        run: uname -a
+      - name: Memory Test
+        run: free -h
+      - name: Hello from the Pi
+        run: echo "The Edge Runner is alive and working in Houston!"
